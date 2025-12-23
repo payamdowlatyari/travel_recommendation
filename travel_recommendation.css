@@ -1,0 +1,139 @@
+/* Basic CSS for the navigation bar */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav {
+    background-color: #333;
+    color: #f0f0f0;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+  }
+  
+  nav ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  nav ul li {
+    display: inline;
+    margin-right: 10px;
+  }
+  
+  nav a {
+    text-decoration: none;
+    color: #f0f0f0;
+    font-weight: bold;
+    font-size: small;
+  }
+  
+  /* Basic CSS for the form elements */
+  body {
+    font-family: Arial, sans-serif;
+    /* margin: 20px; */
+    background-image: url("img/new-york2.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+  
+  h1 {
+    margin-bottom: 20px;
+    font-size: xx-large;
+    text-transform: uppercase;
+    color: #f0f0f0;
+  }
+  
+  div {
+    margin-bottom: 10px;
+  }
+  
+  label {
+    display: inline-block;
+    width: 100px;
+    color: #f0f0f0;
+  }
+  
+  input[type="text"],
+  input[type="number"],
+  select {
+    width: 200px;
+    padding: 5px;
+  }
+  
+  button {
+    padding: 5px 8px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 3px;
+  }
+  
+  button:hover {
+    background-color: #45a049;
+  }
+  
+  /* Basic CSS for the report section */
+  h2 {
+    margin-top: 30px;
+  }
+
+  .container {
+    margin: auto;
+    padding: 10px; 
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+  }
+
+  .description {
+    font-size: medium;
+    color: #f0f0f0;
+  }
+
+  .title-box{
+    width: 50%;
+    min-width: 400px;
+    margin: 100px 100px;
+  }
+
+  .searchCondition {
+    background-color: #f0f0f0;
+    width: 50%;
+    min-width: 400px;
+    height: 100%;
+  }
+  
+  #report,#result {
+    padding: 10px;
+    max-width: 400px;
+    word-wrap: break-word;
+  }
+
+#result{
+  height: 400px;
+  width: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-direction: column;
+}
+  #result img{
+    width: 300px;
+    height: 200px;
+  }
+  #result p {
+    font-size: small;
+    max-width: 300px;
+    margin-bottom: 100px;
+  }
+  #conditionInput{
+    width: 200px;
+    height: 20px;
+    border-radius: 10px;
+  }
